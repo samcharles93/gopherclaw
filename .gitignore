@@ -1,0 +1,6 @@
+gopherclaw
+gopherclaw.db
+*.db-shm
+server.log
+*.db-wal
+.local/

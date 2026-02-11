@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>GopherClaw</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section id="tasks-section">
+        <h2>GopherClaw</h2>
+        <div class="task-scroll">
+            <ul id="task-list"></ul>
+        </div>
+        <form id="task-form">
+            <input id="task-title" type="text" placeholder="New task..." required />
+            <button type="submit">+</button>
+        </form>
+    </section>
+
+    <div id="chat-container">
+        <main id="messages"></main>
+        <form id="chat-form">
+            <input id="text" type="text" placeholder="Ask GopherClaw anything..." autocomplete="off" required />
+            <button id="send" type="submit">Send</button>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
